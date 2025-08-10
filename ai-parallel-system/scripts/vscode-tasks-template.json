@@ -1,0 +1,105 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "MT4 - Compile Single File",
+      "type": "shell",
+      "command": "\"C:/Program Files/MetaTrader 4/metaeditor.exe\"",
+      "args": [
+        "/compile:${file}",
+        "/log:${workspaceFolder}/compile.log"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": false
+      },
+      "problemMatcher": [],
+      "detail": "MQL4ファイルの単一コンパイル（Ctrl+Shift+B）"
+    },
+    {
+      "label": "MT4 - Compile All Experts",
+      "type": "shell",
+      "command": "\"C:/Program Files/MetaTrader 4/metaeditor.exe\"",
+      "args": [
+        "/compile:${workspaceFolder}/src/experts",
+        "/log:${workspaceFolder}/compile_all.log"
+      ],
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": false
+      },
+      "problemMatcher": [],
+      "detail": "全ExpertAdvisorファイルのバッチコンパイル"
+    },
+    {
+      "label": "MT4 - Compile All Indicators",
+      "type": "shell",
+      "command": "\"C:/Program Files/MetaTrader 4/metaeditor.exe\"",
+      "args": [
+        "/compile:${workspaceFolder}/src/indicators",
+        "/log:${workspaceFolder}/compile_indicators.log"
+      ],
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": false
+      },
+      "problemMatcher": [],
+      "detail": "全カスタム指標ファイルのバッチコンパイル"
+    },
+    {
+      "label": "MT4 - View Compile Log",
+      "type": "shell",
+      "command": "type",
+      "args": ["${workspaceFolder}/compile.log"],
+      "group": "test",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": false
+      },
+      "problemMatcher": [],
+      "detail": "コンパイルログの表示"
+    },
+    {
+      "label": "MT4 - Clean Logs",
+      "type": "shell",
+      "command": "del",
+      "args": [
+        "/Q",
+        "${workspaceFolder}/*.log"
+      ],
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "silent",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": true,
+        "clear": false
+      },
+      "problemMatcher": [],
+      "detail": "コンパイルログファイルのクリーンアップ"
+    }
+  ]
+}

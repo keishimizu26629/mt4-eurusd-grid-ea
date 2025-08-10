@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    "nervtech.mq4",
+    "ms-vscode.cpptools",
+    "ms-vscode.vscode-json"
+  ],
+  "unwantedRecommendations": []
+}

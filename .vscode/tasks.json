@@ -1,0 +1,49 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Git Push & Auto Compile",
+      "type": "shell",
+      "command": "git",
+      "args": ["push", "origin", "main"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "panel": "new",
+        "showReuseMessage": false
+      },
+      "problemMatcher": [],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "Check GitHub Actions Status",
+      "type": "shell",
+      "command": "gh",
+      "args": ["run", "list", "--limit", "5"],
+      "group": "test",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "panel": "new"
+      }
+    },
+    {
+      "label": "Download Latest Artifacts",
+      "type": "shell",
+      "command": "gh",
+      "args": ["run", "download", "--name", "compiled-ea"],
+      "group": "test",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "panel": "new"
+      }
+    }
+  ]
+}

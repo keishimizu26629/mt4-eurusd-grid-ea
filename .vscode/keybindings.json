@@ -1,0 +1,12 @@
+[
+  {
+    "key": "cmd+shift+b",
+    "command": "workbench.action.tasks.build",
+    "when": "editorFocus && resourceExtname == .mq4"
+  },
+  {
+    "key": "f7",
+    "command": "workbench.action.tasks.build",
+    "when": "editorFocus && resourceExtname == .mq4"
+  }
+]

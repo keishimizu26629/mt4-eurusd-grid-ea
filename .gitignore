@@ -1,0 +1,101 @@
+# MT4 関連ファイル
+*.ex4
+*.ex5
+*.log
+*.set
+*.tpl
+*.hst
+*.fxt
+
+# MetaTrader データディレクトリ
+MQL4/
+MQL5/
+tester/
+history/
+profiles/
+templates/
+
+# macOS システムファイル
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE・エディタ関連
+.vscode/settings.json
+.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ログファイル
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 一時ファイル
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# 機密情報
+config/api_config.ini
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+
+# Node.js (監視ダッシュボード用)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Python (スクリプト用)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# コンパイル済みファイル
+*.o
+*.obj
+*.exe
+*.dll
+
+# バックアップ・アーカイブ
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# テストデータ
+test_data/
+*.csv
+*.xlsx
+
+# Wine関連 (macOS開発用)
+.wine/
+*.reg
+
+# 開発用一時ファイル
+scratch/
+temp/
+debug/
